@@ -799,6 +799,7 @@ This contains solutions of leetcode problems I solved..
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/itsdevansh5/DSA-grind/tree/master/0004-median-of-two-sorted-arrays) |
+| [0023-merge-k-sorted-lists](https://github.com/itsdevansh5/Leetcode-Problems/tree/master/0023-merge-k-sorted-lists) |
 | [0053-maximum-subarray](https://github.com/itsdevansh5/DSA-grind/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/itsdevansh5/DSA-grind/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/itsdevansh5/Leetcode-Problems/tree/master/0215-kth-largest-element-in-an-array) |
@@ -900,6 +901,7 @@ This contains solutions of leetcode problems I solved..
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/itsdevansh5/Leetcode-Problems/tree/master/0023-merge-k-sorted-lists) |
 | [0215-kth-largest-element-in-an-array](https://github.com/itsdevansh5/Leetcode-Problems/tree/master/0215-kth-largest-element-in-an-array) |
 | [0239-sliding-window-maximum](https://github.com/itsdevansh5/DSA-grind/tree/master/0239-sliding-window-maximum) |
 | [0347-top-k-frequent-elements](https://github.com/itsdevansh5/DSA-grind/tree/master/0347-top-k-frequent-elements) |
@@ -919,6 +921,7 @@ This contains solutions of leetcode problems I solved..
 | [0002-add-two-numbers](https://github.com/itsdevansh5/DSA-grind/tree/master/0002-add-two-numbers) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/itsdevansh5/DSA-grind/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0021-merge-two-sorted-lists](https://github.com/itsdevansh5/DSA-grind/tree/master/0021-merge-two-sorted-lists) |
+| [0023-merge-k-sorted-lists](https://github.com/itsdevansh5/Leetcode-Problems/tree/master/0023-merge-k-sorted-lists) |
 | [0025-reverse-nodes-in-k-group](https://github.com/itsdevansh5/DSA-grind/tree/master/0025-reverse-nodes-in-k-group) |
 | [0061-rotate-list](https://github.com/itsdevansh5/DSA-grind/tree/master/0061-rotate-list) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/itsdevansh5/DSA-grind/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
@@ -1052,5 +1055,10 @@ This contains solutions of leetcode problems I solved..
 ## Merge Sort
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/itsdevansh5/Leetcode-Problems/tree/master/0023-merge-k-sorted-lists) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/itsdevansh5/DSA-grind/tree/master/3737-count-subarrays-with-majority-element-i) |
+## Tournament Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/itsdevansh5/Leetcode-Problems/tree/master/0023-merge-k-sorted-lists) |
 <!---LeetCode Topics End-->
